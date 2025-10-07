@@ -1,0 +1,1 @@
+{"version":3,"file":"contract.config.js","sourceRoot":"","sources":["../../../../backend/src/blockchain/contract.config.ts"],"names":[],"mappings":";;;AAAA,mCAAgC;AAChC,IAAA,eAAM,GAAE,CAAC;AAEI,QAAA,cAAc,GAAG;IAC5B,MAAM,EAAE,OAAO,CAAC,GAAG,CAAC,OAAQ;IAC5B,UAAU,EAAE,OAAO,CAAC,GAAG,CAAC,WAAY;IACpC,eAAe,EAAE,OAAO,CAAC,GAAG,CAAC,gBAAiB;CAC/C,CAAC;AAEF,cAAc,CAAC"}

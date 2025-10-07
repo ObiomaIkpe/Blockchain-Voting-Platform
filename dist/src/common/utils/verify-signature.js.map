@@ -1,0 +1,1 @@
+{"version":3,"file":"verify-signature.js","sourceRoot":"","sources":["../../../../src/common/utils/verify-signature.ts"],"names":[],"mappings":";;AAEA,0CAOC;AATD,mCAAgC;AAEhC,SAAgB,eAAe,CAC7B,OAAe,EACf,OAAe,EACf,SAAiB;IAEjB,MAAM,SAAS,GAAG,eAAM,CAAC,aAAa,CAAC,OAAO,EAAE,SAAS,CAAC,CAAC;IAC3D,OAAO,SAAS,CAAC,WAAW,EAAE,KAAK,OAAO,CAAC,WAAW,EAAE,CAAC;AAC3D,CAAC"}
